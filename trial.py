@@ -12,4 +12,13 @@ def factorial(num):
         else:
             facto = facto * facto(num-1)
             num = num -1  
-        return factorial
+        return factorialadd
+
+# version 2
+def factorial(num):
+    if num == 1:
+        return 1
+    else:
+        return num * factorial(num-1)   
+    
+    
